@@ -140,3 +140,59 @@ When you walk over to the library desktop at noon, you only need to commit two f
 Cross-Reference: Crystal-Bell GitHub Archive (mad-works-systems, cenote-core, mad-works-chapters, v1.0-CORE-MANIFESTO-INDEX, v2.0-CORE-MANIFESTO-INDEX, the-next-strange-thing, Master-Hub-START-HERE, -Contribution-Integration-), M.A.D. WORKS System Etc. Notebook.
 # AGENTIC-HANDSHAKE-v3.md
 HANDSHAKE-v3
+Standard YAML Headliner + Repository Footer Template
+Put a YAML header at the very top of each Markdown file or chapter you commit, and a matching footer at the bottom so every piece carries its subject label, repo cross-reference, licensing note, and concept-vs.-tested boundary.
+github.com/Crystal-Bell
+Here is how to standardize the YAML frontmatter headliners and repository footers for everything covered in this session—including repositories on [github.com/Crystal-Bell](https://github.com/Crystal-Bell) (such as Master-Hub-START-HERE-, The-Conflict-as-Data-Protocol, -Contribution-Integration-, and other Crystal-Bell repos)—and how to handle repositories that were initialized without a README.md file or where you want to add a new file directly.
+1. Why a Repo Missing a README.md Looks Locked or Incomplete
+When a repository is created without a README.md (or with only a LICENSE or empty/dotfile structure), the web view won't show a rendered README block until a file is added.
+ * Fix in GitHub Web UI: Open the repository → click Add file → Create new file → name it README.md (or docs/SPEC.md) → paste your YAML headliner, body, and footer → Commit changes.
+ * Fix on Mobile / Tablet: If the mobile interface hides the Add file button on a blank or minimal repo, switch to Desktop view in your mobile browser or open the repo URL and append /new/main (or /new/master, depending on the default branch name) to open the file creator directly.
+2. Standard YAML Headliner + Repository Footer Template
+Put a YAML header at the very top of each Markdown file or chapter you commit, and a matching footer at the bottom so every piece carries its subject label, repo cross-reference, licensing note, and concept-vs.-tested boundary.
+---
+title: "Standing Constraint & Platform Architecture Notes"
+originator: "Crystal Amber Charlton (Crystal Amber Connors-Charlton)"
+account: "https://github.com/Crystal-Bell"
+repository: "Crystal-Bell/<repo-name>"
+subject_labels:
+  - "standing-constraint-model"
+  - "adaptive-constraint-model"
+  - "substack-serial"
+  - "patreon-collections"
+  - "open-source-licensing"
+status: "concept-and-documentation-only"
+unlinked_archive_note: "Local archive files (~30 GB) and physical/field builds are separate from verified hardware, safety testing, or legal permits."
+license_terms: "Specify exact open-source license in repository LICENSE file (e.g., MIT / CERN-OHL / CC-BY-SA) and consult licensed counsel for legal or IP advice."
+cross_references:
+  - "https://github.com/Crystal-Bell/Master-Hub-START-HERE-"
+  - "https://github.com/Crystal-Bell/-Contribution-Integration-"
+tags:
+  - "#MADWORKS"
+  - "#StandingLivingConstraint"
+  - "#OpenSourceBlueprint"
+  - "#ConceptVsTested"
+---
+
+[Main content, chapter text, or specification goes here.]
+
+---
+**Repository Footer & Provenance**
+* **Originator:** Crystal Amber Charlton (Crystal Amber Connors-Charlton) — `https://github.com/Crystal-Bell`
+* **Cross-Reference:** Linked to `Crystal-Bell/<repo-name>` and related `Crystal-Bell` repositories.
+* **Status & Reality Check:** Documented concept, serial text, or architectural note—not finished hardware, verified software, safety-certified gear, permitted infrastructure, or legal advice. Unlinked local files or unbuilt prototypes remain separate unless explicitly committed and verified.
+* **License & Terms:** Governed by the repository's `LICENSE` file; open-source terms apply only to included files and do not create legal immunity or substitute for licensed legal counsel.
+* **Tags:** `#MADWORKS` `#StandingLivingConstraint` `#OpenSourceBlueprint` `#ConceptVsTested`
+
+3. Subject Labels for What Was Covered in This Session
+Use consistent subject_labels across commits so every topic maps cleanly to its repository and later shelf/series notes:
+| Session Topic / Workstream | Recommended subject_labels | Related Repo / Context | Reality & Scope Label |
+|---|---|---|---|
+| Core Governance & Restraint Model | core-governance, adaptive-constraint-model, standing-constraint-model | Crystal-Bell core / governance & Master-Hub-START-HERE- | Conceptual framework & written notes; not live system execution or legal governance |
+| Substack Serial (The Standing Constraint, Ch. 1–12) | substack-serial, read-aloud-workshop, narrative-architecture | Linked to Crystal-Bell source repos | Serialized drafts & commentary; not finished published books or verified claims |
+| Patreon Multimedia Shelves | patreon-collections, cartoons-characters, games-system-play, songs-audio-video | Cross-referenced to Crystal-Bell repos | Curated media/concept groupings; not shipped games, finished animation, or tested gear |
+| Hardware, Field Gear & Water/Mesh Systems | mad-wear, mad-grips-plus, waterwall-hydroball, offline-mesh-icip | Crystal-Bell hardware/system repos | Design concepts & specs; not tested hardware, safety-certified equipment, or field permits |
+| Licensing, Prior Art & Anti-Monopoly Boundaries | open-source-licensing, provenance-audit, prior-art-notes | Crystal-Bell/-Contribution-Integration- & repo LICENSE files | Documentation & licensing notes; not legal advice or guaranteed anti-monopoly protection |
+4. Practical Limits to Keep in Mind
+ * YAML Is Metadata, Not Legal Protection: Adding YAML fields, hashtags, and footers makes your files easier to search, cross-reference, and audit—it does not by itself enforce a license or replace a formal LICENSE file or licensed legal counsel.
+ * Unlinked Files Stay Unlinked: Mentioning a local file, unlinked archive (~30 GB), or discarded prototype in a YAML header does not upload that file into GitHub or prove real-world performance.
